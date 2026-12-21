@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>جەمیل محەمەد ساڵح | جمیل محمد صالح</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-paper: #faf7f2;
+      --bg-card: rgba(255, 253, 249, 0.92);
+      --bg-subtle: #f1ebe1;
+      --ink: #171513;
+      --ink-muted: #4b453e;
+      --accent: #8c6239;
+      --accent-dark: #6a4726;
+      --accent-soft: rgba(140, 98, 57, 0.12);
+      --border: rgba(52, 41, 29, 0.14);
+      --shadow: 0 12px 32px rgba(23, 21, 19, 0.06);
+      --font-body-rtl: "Vazirmatn", "Noto Naskh Arabic", Tahoma, sans-serif;
+      --font-head-rtl: "Amiri", "Noto Naskh Arabic", Georgia, serif;
+      --font-body-en: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-head-en: "Cormorant Garamond", Georgia, serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-paper);
+      color: var(--ink);
+      font-family: var(--font-body-rtl);
+      font-size: 16px;
+      line-height: 1.95;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    body[data-lang="en"] {
+      font-family: var(--font-body-en);
+      line-height: 1.75;
+    }
+
+    h1, h2, h3, .brand-title {
+      font-family: var(--font-head-rtl);
+      font-weight: 700;
+      line-height: 1.45;
+      margin-top: 0;
+      color: var(--ink);
+    }
+
+    body[data-lang="en"] h1,
+    body[data-lang="en"] h2,
+    body[data-lang="en"] h3,
+    body[data-lang="en"] .brand-title {
+      font-family: var(--font-head-en);
+      line-height: 1.25;
+    }
+
+    .ltr-num {
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+    }
+
+    /* پس‌زمینه ترازوی عدالت با کنتراست مشخص روی سطح روشن */
+    .bg-marks {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .scale-mark {
+      position: absolute;
+      color: rgba(106, 71, 38, 0.13);
+    }
+
+    .scale-mark.hero-scale {
+      top: 90px;
+      inset-inline-end: -45px;
+      width: 390px;
+      height: 390px;
+      transform: rotate(-8deg);
+    }
+
+    .scale-mark.mid-scale {
+      top: 48%;
+      inset-inline-start: -55px;
+      width: 420px;
+      height: 420px;
+      transform: rotate(9deg);
+    }
+
+    .scale-mark.low-scale {
+      bottom: 40px;
+      inset-inline-end: 4%;
+      width: 340px;
+      height: 340px;
+      transform: rotate(-5deg);
+    }
+
+    .section-watermark {
+      position: relative;
+      z-index: 1;
+    }
+
+    .section-watermark::before {
+      content: "";
+      position: absolute;
+      inset-inline-end: 24px;
+      top: 24px;
+      width: 140px;
+      height: 140px;
+      opacity: 0.11;
+      pointer-events: none;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='%236a4726' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cline x1='60' y1='14' x2='60' y2='102'/%3E%3Cline x1='24' y1='34' x2='96' y2='34'/%3E%3Cpath d='M42 102h36'/%3E%3Cpath d='M24 34L12 64h24z'/%3E%3Cpath d='M96 34L84 64h24z'/%3E%3Ccircle cx='60' cy='24' r='5'/%3E%3C/svg%3E");
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* نوار بالا */
+    header.topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      backdrop-filter: blur(12px);
+      background: rgba(250, 247, 242, 0.9);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+
+    .brand-title {
+      font-size: 1.45rem;
+      margin: 0;
+      letter-spacing: 0.2px;
+    }
+
+    nav.topnav {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    nav.topnav a {
+      text-decoration: none;
+      color: var(--ink-muted);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+    }
+
+    nav.topnav a:hover {
+      color: var(--accent-dark);
+    }
+
+    .lang-switcher {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      background: var(--bg-subtle);
+      gap: 2px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: var(--accent-dark);
+      color: #fff;
+    }
+
+    /* بخش معرفی */
+    .hero {
+      padding: 64px 0 48px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--accent-dark);
+      background: var(--accent-soft);
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      margin-bottom: 16px;
+    }
+
+    .hero-lead {
+      font-size: 1.08rem;
+      color: var(--ink-muted);
+      margin-bottom: 24px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.96rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent-dark);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--ink);
+    }
+
+    .btn-outline {
+      background: var(--bg-card);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-dark);
+      color: var(--accent-dark);
+    }
+
+    .hero-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-panel h2 {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+
+    .hero-panel p {
+      margin: 0 0 14px;
+      color: var(--ink-muted);
+      font-size: 0.96rem;
+    }
+
+    .wa-badge {
+      display: block;
+      padding: 12px 14px;
+      border-radius: 10px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-weight: 600;
+      text-align: center;
+      direction: ltr;
+      unicode-bidi: isolate;
+      margin-bottom: 14px;
+    }
+
+    /* بخش‌ها */
+    section.block {
+      padding: 56px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      margin-bottom: 28px;
+      max-width: 780px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+      margin-bottom: 10px;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--ink-muted);
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      font-size: 1.28rem;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 0.97rem;
+    }
+
+    /* بخش ویژه ناوبژیوانی اتاق مشترک بازرگانی */
+    .arbitration-box {
+      background: var(--bg-card);
+      border: 1px solid rgba(106, 71, 38, 0.32);
+      border-inline-start: 5px solid var(--accent-dark);
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .arbitration-box h3 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+      color: var(--accent-dark);
+    }
+
+    .arbitration-box p {
+      margin: 0 0 12px;
+      color: var(--ink);
+    }
+
+    .arbitration-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* کتابخانه منابع چهارزبانه */
+    .library-controls {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .filter-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background: var(--accent-dark);
+      color: #fff;
+      border-color: var(--accent-dark);
+    }
+
+    .search-input {
+      min-width: 240px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    .library-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .resource-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: var(--shadow);
+    }
+
+    .resource-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.84rem;
+      color: var(--accent-dark);
+      font-weight: 600;
+    }
+
+    .resource-card h3 {
+      font-size: 1.15rem;
+      margin: 4px 0 8px;
+    }
+
+    .resource-card p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+    }
+
+    .read-link {
+      align-self: flex-start;
+      background: none;
+      border: none;
+      padding: 0;
+      color: var(--accent-dark);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    /* فرم رزرو نوبت واتس‌اپ */
+    .booking-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    form.booking-form {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.95rem;
+    }
+
+    .form-group textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    /* مودال مطالعه منبع */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(23, 21, 19, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 60;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--bg-paper);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      width: min(640px, 100%);
+      max-height: 85vh;
+      overflow-y: auto;
+      padding: 26px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+    }
+
+    .modal-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .close-btn {
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--ink);
+      border-radius: 8px;
+      padding: 6px 12px;
+      cursor: pointer;
+      font-family: inherit;
+      font-weight: 600;
+    }
+
+    footer {
+      padding: 28px 0;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 0.92rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid,
+      .cards-grid,
+      .library-grid,
+      .booking-grid,
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body data-lang="ckb">
+  <!-- نشان‌های ترازوی عدالت در پس‌زمینه سطح روشن -->
+  <div class="bg-marks" aria-hidden="true">
+    <svg class="scale-mark hero-scale" viewBox="0 0 240 240" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="120" y1="24" x2="120" y2="206" />
+      <line x1="46" y1="66" x2="194" y2="66" />
+      <path d="M84 206h72" />
+      <path d="M102 206l18-24 18 24" />
+      <path d="M46 66L20 124h52z" />
+      <path d="M194 66l-26 58h52z" />
+      <circle cx="120" cy="46" r="10" />
+    </svg>
+
+    <svg class="scale-mark mid-scale" viewBox="0 0 240 240" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="120" y1="28" x2="120" y2="204" />
+      <line x1="52" y1="70" x2="188" y2="70" />
+      <path d="M86 204h68" />
+      <path d="M52 70L28 126h48z" />
+      <path d="M188 70l-24 56h48z" />
+      <circle cx="120" cy="50" r="9" />
+    </svg>
+
+    <svg class="scale-mark low-scale" viewBox="0 0 240 240" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="120" y1="26" x2="120" y2="202" />
+      <line x1="50" y1="68" x2="190" y2="68" />
+      <path d="M88 202h64" />
+      <path d="M50 68L27 122h46z" />
+      <path d="M190 68l-23 54h46z" />
+      <circle cx="120" cy="48" r="9" />
+    </svg>
+  </div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-title" id="brandName">جەمیل محەمەد ساڵح</div>
+
+      <nav class="topnav">
+        <a href="#areas" id="navAreas">بوارەکانی کار</a>
+        <a href="#arbitration" id="navArbitration">ناوبژیوانی ژوور</a>
+        <a href="#library" id="navLibrary">کتێبخانەی یاسایی</a>
+        <a href="#booking" id="navBooking">حجزکردنی نۆرە</a>
+      </nav>
+
+      <!-- ترتیب زبان‌ها: کوردی، عربی، فارسی، انگلیسی -->
+      <div class="lang-switcher" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" data-lang="ckb">کوردی</button>
+        <button type="button" class="lang-btn" data-lang="ar">عربی</button>
+        <button type="button" class="lang-btn" data-lang="fa">فارسی</button>
+        <button type="button" class="lang-btn" data-lang="en">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-watermark">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" id="heroEyebrow">پێناسەی کەسیی پارێزەر</span>
+          <h1 id="heroTitle">جەمیل محەمەد ساڵح</h1>
+          <p class="hero-lead" id="heroLead">
+            بەدواداچوون و راوێژ و نوێنەرایەتی یاسایی لە بوارە جۆراوجۆرەکان؛ لە ناوبژیوانی کێشە بازرگانییەکانی ژووری بازرگانی هاوبەشەوە تا کێشەکانی خێزان، دۆسیە مەدەنی و یاساییەکان و دۆسیە سزاییەکان.
+          </p>
+          <div class="actions">
+            <a href="#booking" class="btn btn-primary" id="heroCtaPrimary">حجزکردنی نۆرە لە واتسئاپ</a>
+            <a href="#library" class="btn btn-outline" id="heroCtaSecondary">سەردانی کتێبخانەی یاسایی</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <h2 id="panelTitle">پەیوەندی راستەوخۆ لە واتسئاپ</h2>
+          <p id="panelDesc">بۆ رێکخستنی کاتی گفتوگۆ، ناردنی کورتەی بابەت یان داواکاری ناوبژیوانی، راستەوخۆ لە رێگەی واتسئاپەوە پەیوەندی بکەن.</p>
+          <div class="wa-badge">+964 750 461 9953</div>
+          <a id="directWaLink" href="https://wa.me/9647504619953" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">
+            کردنەوەی گفتوگۆ لە واتسئاپ
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="areas" class="block section-watermark">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="areasTitle">بوارەکانی کار و دۆسیەکان</h2>
+          <p id="areasSubtitle">کارکردن لە بوارە یاسایی و دادوەرییە جیاوازەکان بەپێی پێویستی هەر دۆسیە و گرێبەستێک.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card">
+            <h3 id="area1Title">ناوبژیوانی لە ژووری بازرگانی هاوبەش</h3>
+            <p id="area1Desc">وەرگرتنی رۆڵی ناوبژیوان بۆ چارەسەرکردنی ناکۆکییە بازرگانی و گرێبەستییەکان کاتێک لە مەرجی گرێبەستدا دیاری کرا بێت.</p>
+          </article>
+
+          <article class="card">
+            <h3 id="area2Title">کێشەکانی خێزان</h3>
+            <p id="area2Desc">راوێژ و بەدواداچوونی یاسایی لە پرسەکانی خێزان، گرێبەست و ماف و ئەرکەکانی پەیوەست بە باری کەسێتی بە پاراستنی تەواوی نهێنی.</p>
+          </article>
+
+          <article class="card">
+            <h3 id="area3Title">دۆسیە مەدەنی و یاساییەکان</h3>
+            <p id="area3Desc">داڕشتن و پێداچوونەوەی گرێبەستەکان، داواکارییە مافییەکان، قەرەبووکردنەوە، کێشەی مولک و پابەندییە گرێبەستییەکان.</p>
+          </article>
+
+          <article class="card">
+            <h3 id="area4Title">دۆسیە سزاییەکان</h3>
+            <p id="area4Desc">بەدواداچوونی یاسایی و بەرگری و راوێژ لە دۆسیە سزاییەکان بەپێی رێکارە یاسایی و دادوەرییەکان.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="arbitration" class="block section-watermark">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="arbTitle">رێنمایی سیستەمی ناوبژیوانی ژووری بازرگانی هاوبەش</h2>
+          <p id="arbSubtitle">چۆنیەتی سوودوەرگرتن لە مەرجی ناوبژیوانی پێش واژۆکردنی گرێبەستەکان.</p>
+        </div>
+
+        <div class="arbitration-box">
+          <h3 id="arbBoxTitle">دانانی مەرجی ناوبژیوانی پێش بەستنی گرێبەست</h3>
+          <p id="arbP1">
+            ئەو لایەنانەی خوازیاری جێبەجێکردنی مەرجی ناوبژیوانین، پێویستە پێش لەو گرێبەستانەی دەیانبەستن، «بڕگە یان مەرجی ناوبژیوانی» لەناو خاڵەکانی گرێبەستەکەیاندا جێگیر بکەن.
+          </p>
+          <p id="arbP2">
+            مانای ئەمە ئەوەیە ئەگەر ئەو گرێبەستە لەگەڵ لایەنی بەرامبەر تووشی کێشە یان ناکۆکی بوو، مەرجی ناوبژیوانی لێرەدا وەک ناوبژیوانی لایەنێک دەناسێنرێت؛ و ئەگەر ئەو ناوبژیوانە من بم (جەمیل محەمەد ساڵح)، دەتوانم لەم بوارەدا هاوکاری بکەم.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="library" class="block section-watermark">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="libTitle">کتێبخانەی سەرچاوە یاساییەکان (چوارزمانە)</h2>
+          <p id="libSubtitle">کۆمەڵێک سەرچاوە و رێنمایی یاسایی بە زمانەکانی کوردی، عەرەبی، فارسی و ئینگلیزی بۆ خوێندنەوە و ئاشنابوون.</p>
+        </div>
+
+        <div class="library-controls">
+          <div class="filter-tabs" id="filterTabs">
+            <button type="button" class="filter-btn active" data-filter="current" id="filterCurrent">زمانی هەنووکە</button>
+            <button type="button" class="filter-btn" data-filter="all" id="filterAll">هەموو</button>
+            <button type="button" class="filter-btn" data-filter="ckb">کوردی</button>
+            <button type="button" class="filter-btn" data-filter="ar">عربی</button>
+            <button type="button" class="filter-btn" data-filter="fa">فارسی</button>
+            <button type="button" class="filter-btn" data-filter="en">English</button>
+          </div>
+          <input type="search" id="libSearch" class="search-input" placeholder="گەڕان لە سەرچاوەکان..." />
+        </div>
+
+        <div class="library-grid" id="libraryGrid"></div>
+      </div>
+    </section>
+
+    <section id="booking" class="block section-watermark">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="bookTitle">حجزکردنی نۆرە و پەیوەندی لە واتسئاپ</h2>
+          <p id="bookSubtitle">زانیارییەکانت بنووسە تا پەیامێکی رێکخراو راستەوخۆ بۆ واتسئاپی جەمیل محەمەد ساڵح دروست بکرێت و بنێردرێت.</p>
+        </div>
+
+        <div class="booking-grid">
+          <form class="booking-form" id="bookingForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="clientName" id="lblName">ناوی تەواو</label>
+                <input type="text" id="clientName" required />
+              </div>
+              <div class="form-group">
+                <label for="clientPhone" id="lblPhone">ژمارەی پەیوەندی / واتسئاپ</label>
+                <input type="tel" id="clientPhone" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="caseType" id="lblCaseType">جۆری بابەت یان داواکاری</label>
+                <select id="caseType">
+                  <option value="arbitration" id="optArb">ناوبژیوانی لە ژووری بازرگانی هاوبەش</option>
+                  <option value="family" id="optFamily">کێشەکانی خێزان</option>
+                  <option value="civil" id="optCivil">دۆسیە مەدەنی و یاساییەکان</option>
+                  <option value="criminal" id="optCriminal">دۆسیە سزاییەکان</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="attendeeCount" id="lblAttendees">ژمارەی کەسەکان</label>
+                <select id="attendeeCount">
+                  <option value="1" id="optAtt1">1 کەس</option>
+                  <option value="2" id="optAtt2">2 کەس</option>
+                  <option value="3" id="optAtt3">3 کەس</option>
+                  <option value="4" id="optAtt4">4 کەس</option>
+                  <option value="5+" id="optAtt5">5 کەس یان زیاتر</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="preferredTime" id="lblTime">کاتی گونجاوی پێشنیارکراو</label>
+              <input type="text" id="preferredTime" />
+            </div>
+
+            <div class="form-group">
+              <label for="caseSummary" id="lblSummary">کورتەی بابەت</label>
+              <textarea id="caseSummary" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="submitBooking">ناردنی داواکاری نۆرە بۆ واتسئاپ</button>
+          </form>
+
+          <div class="card">
+            <h3 id="sideBookTitle">رێنمایی ناردنی نۆرە</h3>
+            <p id="sideBookDesc"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" id="footerText"></div>
+  </footer>
+
+  <!-- مودال خوێندنەوەی سەرچاوە -->
+  <div class="modal-backdrop" id="resourceModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-top">
+        <div>
+          <div class="resource-meta" id="modalLang"></div>
+          <h3 id="modalTitle" style="margin-top:6px;"></h3>
+        </div>
+        <button type="button" class="close-btn" id="closeModal">✕</button>
+      </div>
+      <div id="modalBody" style="color: var(--ink-muted); white-space: pre-line;"></div>
+    </div>
+  </div>
+
+  <script>
+    const WHATSAPP_NUMBER = "9647504619953";
+    const PHONE_DISPLAY_HTML = '<span class="ltr-num">+964 750 461 9953</span>';
+
+    const UI_TEXT = {
+      ckb: {
+        dir: "rtl",
+        brand: "جەمیل محەمەد ساڵح",
+        navAreas: "بوارەکانی کار",
+        navArbitration: "ناوبژیوانی ژوور",
+        navLibrary: "کتێبخانەی یاسایی",
+        navBooking: "حجزکردنی نۆرە",
+        heroEyebrow: "پێناسەی کەسیی پارێزەر",
+        heroTitle: "جەمیل محەمەد ساڵح",
+        heroLead: "بەدواداچوون و راوێژ و نوێنەرایەتی یاسایی لە بوارە جۆراوجۆرەکان؛ لە ناوبژیوانی کێشە بازرگانییەکانی ژووری بازرگانی هاوبەشەوە تا کێشەکانی خێزان، دۆسیە مەدەنی و یاساییەکان و دۆسیە سزاییەکان.",
+        heroCtaPrimary: "حجزکردنی نۆرە لە واتسئاپ",
+        heroCtaSecondary: "سەردانی کتێبخانەی یاسایی",
+        panelTitle: "پەیوەندی راستەوخۆ لە واتسئاپ",
+        panelDesc: "بۆ رێکخستنی کاتی گفتوگۆ، ناردنی کورتەی بابەت یان داواکاری ناوبژیوانی، راستەوخۆ لە رێگەی واتسئاپەوە پەیوەندی بکەن.",
+        panelBtn: "کردنەوەی گفتوگۆ لە واتسئاپ",
+        areasTitle: "بوارەکانی کار و دۆسیەکان",
+        areasSubtitle: "کارکردن لە بوارە یاسایی و دادوەرییە جیاوازەکان بەپێی پێویستی هەر دۆسیە و گرێبەستێک.",
+        area1Title: "ناوبژیوانی لە ژووری بازرگانی هاوبەش",
+        area1Desc: "وەرگرتنی رۆڵی ناوبژیوان بۆ چارەسەرکردنی ناکۆکییە بازرگانی و گرێبەستییەکان کاتێک لە مەرجی گرێبەستدا دیاری کرا بێت.",
+        area2Title: "کێشەکانی خێزان",
+        area2Desc: "راوێژ و بەدواداچوونی یاسایی لە پرسەکانی خێزان، گرێبەست و ماف و ئەرکەکانی پەیوەست بە باری کەسێتی بە پاراستنی تەواوی نهێنی.",
+        area3Title: "دۆسیە مەدەنی و یاساییەکان",
+        area3Desc: "داڕشتن و پێداچوونەوەی گرێبەستەکان، داواکارییە مافییەکان، قەرەبووکردنەوە، کێشەی مولک و پابەندییە گرێبەستییەکان.",
+        area4Title: "دۆسیە سزاییەکان",
+        area4Desc: "بەدواداچوونی یاسایی و بەرگری و راوێژ لە دۆسیە سزاییەکان بەپێی رێکارە یاسایی و دادوەرییەکان.",
+        arbTitle: "رێنمایی سیستەمی ناوبژیوانی ژووری بازرگانی هاوبەش",
+        arbSubtitle: "چۆنیەتی سوودوەرگرتن لە مەرجی ناوبژیوانی پێش واژۆکردنی گرێبەستەکان.",
+        arbBoxTitle: "دانانی مەرجی ناوبژیوانی پێش بەستنی گرێبەست",
+        arbP1: "ئەو لایەنانەی خوازیاری جێبەجێکردنی مەرجی ناوبژیوانین، پێویستە پێش لەو گرێبەستانەی دەیانبەستن، «بڕگە یان مەرجی ناوبژیوانی» لەناو خاڵەکانی گرێبەستەکەیاندا جێگیر بکەن.",
+        arbP2: "مانای ئەمە ئەوەیە ئەگەر ئەو گرێبەستە لەگەڵ لایەنی بەرامبەر تووشی کێشە یان ناکۆکی بوو، مەرجی ناوبژیوانی لێرەدا وەک ناوبژیوانی لایەنێک دەناسێنرێت؛ و ئەگەر ئەو ناوبژیوانە من بم (جەمیل محەمەد ساڵح)، دەتوانم لەم بوارەدا هاوکاری بکەم.",
+        libTitle: "کتێبخانەی سەرچاوە یاساییەکان (چوارزمانە)",
+        libSubtitle: "کۆمەڵێک سەرچاوە و رێنمایی یاسایی بە زمانەکانی کوردی، عەرەبی، فارسی و ئینگلیزی بۆ خوێندنەوە و ئاشنابوون.",
+        filterCurrent: "زمانی هەنووکە",
+        filterAll: "هەموو",
+        searchPlaceholder: "گەڕان لە سەرچاوەکان...",
+        bookTitle: "حجزکردنی نۆرە و پەیوەندی لە واتسئاپ",
+        bookSubtitle: "زانیارییەکانت بنووسە تا پەیامێکی رێکخراو راستەوخۆ بۆ واتسئاپی جەمیل محەمەد ساڵح دروست بکرێت و بنێردرێت.",
+        lblName: "ناوی تەواو",
+        lblPhone: "ژمارەی پەیوەندی / واتسئاپ",
+        lblCaseType: "جۆری بابەت یان داواکاری",
+        optArb: "ناوبژیوانی لە ژووری بازرگانی هاوبەش",
+        optFamily: "کێشەکانی خێزان",
+        optCivil: "دۆسیە مەدەنی و یاساییەکان",
+        optCriminal: "دۆسیە سزاییەکان",
+        lblAttendees: "ژمارەی کەسەکان",
+        optAtt1: "1 کەس",
+        optAtt2: "2 کەس",
+        optAtt3: "3 کەس",
+        optAtt4: "4 کەس",
+        optAtt5: "5 کەس یان زیاتر",
+        lblTime: "کاتی گونجاوی پێشنیارکراو",
+        lblSummary: "کورتەی بابەت",
+        submitBooking: "ناردنی داواکاری نۆرە بۆ واتسئاپ",
+        sideBookTitle: "رێنمایی ناردنی نۆرە",
+        sideBookDesc: `دوای پڕکردنەوەی فۆرمەکە، واتسئاپ بە دەقێکی ئامادەکراو لەسەر ژمارەی ${PHONE_DISPLAY_HTML} دەکرێتەوە. تکایە بەڵگەنامە هەستیارەکان تەنها دوای رێککەوتن و دەستپێکردنی گفتوگۆ بنێرن.`,
+        footerText: `جەمیل محەمەد ساڵح | واتسئاپ: ${PHONE_DISPLAY_HTML}`,
+        readMore: "خوێندنەوەی سەرچاوە"
+      },
+      ar: {
+        dir: "rtl",
+        brand: "جميل محمد صالح",
+        navAreas: "مجالات العمل",
+        navArbitration: "تحكيم الغرفة",
+        navLibrary: "المكتبة القانونية",
+        navBooking: "حجز موعد",
+        heroEyebrow: "تعريف شخصي بالمحامي",
+        heroTitle: "جميل محمد صالح",
+        heroLead: "متابعة واستشارة وتمثيل قانوني في مختلف المجالات؛ من تحكيم المنازعات التجارية في الغرفة التجارية المشتركة إلى قضايا الأسرة والدعاوى الحقوقية والمدنية والقضايا الجزائية.",
+        heroCtaPrimary: "حجز موعد عبر واتساب",
+        heroCtaSecondary: "تصفح المكتبة القانونية",
+        panelTitle: "تواصل مباشر عبر واتساب",
+        panelDesc: "لتنسيق وقت المناقشة أو إرسال ملخص الموضوع أو طلب التحكيم، يمكن التواصل مباشرة عبر واتساب.",
+        panelBtn: "فتح محادثة واتساب",
+        areasTitle: "مجالات العمل والقضايا",
+        areasSubtitle: "العمل في مختلف المسارات القانونية والتحكيمية بحسب طبيعة كل عقد أو قضية.",
+        area1Title: "التحكيم في الغرفة التجارية المشتركة",
+        area1Desc: "تولي دور المحكم للنظر في النزاعات التجارية والتعاقدية متى تم النص على ذلك في شرط التحكيم ضمن العقد.",
+        area2Title: "قضايا الأسرة",
+        area2Desc: "تقديم الاستشارات والمتابعة القانونية في مسائل الأسرة والأحوال الشخصية مع الحفاظ التام على السرية.",
+        area3Title: "الدعاوى الحقوقية والمدنية",
+        area3Desc: "صياغة ومراجعة العقود والمطالبات الحقوقية والتعويضات ومنازعات العقار والالتزامات التعاقدية.",
+        area4Title: "القضايا الجزائية",
+        area4Desc: "المتابعة القانونية والدفاع والاستشارة في القضايا الجزائية وفق الأطر والإجراءات القانونية المعتمدة.",
+        arbTitle: "إرشادات نظام التحكيم في الغرفة التجارية المشتركة",
+        arbSubtitle: "كيفية الاستفادة من شرط التحكيم قبل إبرام العقود.",
+        arbBoxTitle: "إدراج شرط التحكيم قبل إبرام العقد",
+        arbP1: "الراغبون في تفعيل شرط التحكيم ينبغي عليهم، قبل العقود التي يبرمونها، أن يدرجوا «بند أو شرط التحكيم» ضمن بنود عقودهم.",
+        arbP2: "ومعنى ذلك أنه إذا واجه هذا العقد إشكالاً أو خلافاً مع الطرف المقابل، فإن شرط التحكيم هنا يعرّف جهة التحكيم؛ وإذا كنتُ أنا ذلك المحكّم (جميل محمد صالح)، فيمكنني المساعدة في هذا المجال.",
+        libTitle: "مكتبة المصادر القانونية (رباعية اللغات)",
+        libSubtitle: "مجموعة من المصادر والإرشادات القانونية بالكردية والعربية والفارسية والإنجليزية للاطلاع والاستفادة.",
+        filterCurrent: "لغة الصفحة",
+        filterAll: "الكل",
+        searchPlaceholder: "بحث في المصادر...",
+        bookTitle: "حجز موعد والتواصل عبر واتساب",
+        bookSubtitle: "أدخل بياناتك لتوليد رسالة منظمة وإرسالها مباشرة إلى واتساب جميل محمد صالح.",
+        lblName: "الاسم الكامل",
+        lblPhone: "رقم الهاتف / واتساب",
+        lblCaseType: "نوع الموضوع أو الطلب",
+        optArb: "التحكيم في الغرفة التجارية المشتركة",
+        optFamily: "قضايا الأسرة",
+        optCivil: "الدعاوى الحقوقية والمدنية",
+        optCriminal: "القضايا الجزائية",
+        lblAttendees: "عدد الأشخاص",
+        optAtt1: "شخص واحد",
+        optAtt2: "شخصان",
+        optAtt3: "3 أشخاص",
+        optAtt4: "4 أشخاص",
+        optAtt5: "5 أشخاص أو أكثر",
+        lblTime: "الوقت المقترح المناسب",
+        lblSummary: "ملخص الموضوع",
+        submitBooking: "إرسال طلب الموعد إلى واتساب",
+        sideBookTitle: "إرشادات حجز الموعد",
+        sideBookDesc: `بعد تعبئة النموذج سيُفتح واتساب بنص جاهز على الرقم ${PHONE_DISPLAY_HTML}. يُرجى إرسال المستندات الحساسة فقط بعد الاتفاق وبدء التواصل.`,
+        footerText: `جميل محمد صالح | واتساب: ${PHONE_DISPLAY_HTML}`,
+        readMore: "قراءة المصدر"
+      },
+      fa: {
+        dir: "rtl",
+        brand: "جمیل محمد صالح",
+        navAreas: "حوزه‌های فعالیت",
+        navArbitration: "داوری اتاق",
+        navLibrary: "کتابخانه حقوقی",
+        navBooking: "رزرو نوبت",
+        heroEyebrow: "معرفی شخصی وکیل",
+        heroTitle: "جمیل محمد صالح",
+        heroLead: "پیگیری، مشاوره و وکالت در حوزه‌های گوناگون؛ از داوری اختلافات تجاری اتاق مشترک بازرگانی تا مسائل خانواده، پرونده‌های حقوقی و کیفری.",
+        heroCtaPrimary: "رزرو نوبت در واتس‌اپ",
+        heroCtaSecondary: "ورود به کتابخانه حقوقی",
+        panelTitle: "ارتباط مستقیم در واتس‌اپ",
+        panelDesc: "برای هماهنگی زمان گفتگو، ارسال خلاصه موضوع یا درخواست داوری، مستقیم از طریق واتس‌اپ پیام دهید.",
+        panelBtn: "شروع گفتگو در واتس‌اپ",
+        areasTitle: "حوزه‌های کاری و پرونده‌ها",
+        areasSubtitle: "فعالیت در زمینه‌های مختلف حقوقی و داوری متناسب با نیاز هر قرارداد یا پرونده.",
+        area1Title: "داوری در اتاق مشترک بازرگانی",
+        area1Desc: "پذیرش نقش داور برای رسیدگی به اختلافات تجاری و قراردادی زمانی که در بند داوری قرارداد پیش‌بینی شده باشد.",
+        area2Title: "مسائل خانواده",
+        area2Desc: "مشاوره و پیگیری حقوقی در موضوعات خانواده و احوال شخصیه با رعایت کامل محرمانگی.",
+        area3Title: "پرونده‌های حقوقی و مدنی",
+        area3Desc: "تنظیم و بررسی قراردادها، مطالبات حقوقی، خسارت‌ها، اختلافات ملکی و تعهدات قراردادی.",
+        area4Title: "پرونده‌های کیفری",
+        area4Desc: "پیگیری حقوقی، دفاع و مشاوره در پرونده‌های کیفری بر اساس موازین و تشریفات قانونی.",
+        arbTitle: "راهنمای سیستم داوری اتاق مشترک بازرگانی",
+        arbSubtitle: "نحوه بهره‌مندی از بند داوری پیش از امضای قراردادها.",
+        arbBoxTitle: "گنجاندن بند داوری پیش از انعقاد قرارداد",
+        arbP1: "کسانی که مایل به اجرای بند داوری هستند، بایستی پیش از قراردادهایی که می‌بندند، «بند داوری» را در مفاد قرارداد خود بگنجانند.",
+        arbP2: "به این معنی که اگر این قرارداد با طرف مقابل دچار مشکل یا اختلاف شود، بند داوری در اینجا مرجع داوری را معرفی می‌کند؛ و اگر آن داور من باشم (جمیل محمد صالح)، می‌توانم در این زمینه کمک کنم.",
+        libTitle: "کتابخانه منابع حقوقی (چهارزبانه)",
+        libSubtitle: "مجموعه‌ای از منابع و یادداشت‌های حقوقی به زبان‌های کردی، عربی، فارسی و انگلیسی برای مطالعه و آشنایی.",
+        filterCurrent: "زبان فعلی",
+        filterAll: "همه",
+        searchPlaceholder: "جستجو در منابع...",
+        bookTitle: "رزرو نوبت و تماس در واتس‌اپ",
+        bookSubtitle: "اطلاعات خود را وارد کنید تا متن منظم درخواست مستقیماً برای واتس‌اپ جمیل محمد صالح آماده شود.",
+        lblName: "نام و نام خانوادگی",
+        lblPhone: "شماره تماس / واتس‌اپ",
+        lblCaseType: "نوع موضوع یا درخواست",
+        optArb: "داوری در اتاق مشترک بازرگانی",
+        optFamily: "مسائل خانواده",
+        optCivil: "پرونده‌های حقوقی و مدنی",
+        optCriminal: "پرونده‌های کیفری",
+        lblAttendees: "تعداد نفرات",
+        optAtt1: "1 نفر",
+        optAtt2: "2 نفر",
+        optAtt3: "3 نفر",
+        optAtt4: "4 نفر",
+        optAtt5: "5 نفر یا بیشتر",
+        lblTime: "زمان پیشنهادی مناسب",
+        lblSummary: "خلاصه موضوع",
+        submitBooking: "ارسال درخواست نوبت به واتس‌اپ",
+        sideBookTitle: "نکات رزرو نوبت",
+        sideBookDesc: `پس از تکمیل فرم، واتس‌اپ با متن آماده روی شماره ${PHONE_DISPLAY_HTML} باز می‌شود. مدارک حساس را تنها پس از هماهنگی و آغاز گفتگو ارسال کنید.`,
+        footerText: `جمیل محمد صالح | واتس‌اپ: ${PHONE_DISPLAY_HTML}`,
+        readMore: "مطالعه منبع"
+      },
+      en: {
+        dir: "ltr",
+        brand: "Jamil Mohammed Saleh",
+        navAreas: "Practice Areas",
+        navArbitration: "Chamber Arbitration",
+        navLibrary: "Legal Library",
+        navBooking: "Book Appointment",
+        heroEyebrow: "Personal Attorney Profile",
+        heroTitle: "Jamil Mohammed Saleh",
+        heroLead: "Legal guidance, representation, and dispute resolution across commercial arbitration at the Joint Chamber of Commerce, family matters, civil/legal cases, and criminal cases.",
+        heroCtaPrimary: "Book via WhatsApp",
+        heroCtaSecondary: "Explore Legal Library",
+        panelTitle: "Direct WhatsApp Contact",
+        panelDesc: "To schedule a discussion, share a brief summary, or inquire about arbitration, reach out directly on WhatsApp.",
+        panelBtn: "Chat on WhatsApp",
+        areasTitle: "Areas of Work & Matters",
+        areasSubtitle: "Handling legal and arbitration matters tailored to each contract or case.",
+        area1Title: "Joint Chamber of Commerce Arbitration",
+        area1Desc: "Serving as an arbitrator for commercial and contractual disputes when designated under an arbitration clause.",
+        area2Title: "Family Matters",
+        area2Desc: "Legal advice and representation in family and personal status matters with strict confidentiality.",
+        area3Title: "Civil & Legal Cases",
+        area3Desc: "Drafting and reviewing contracts, civil claims, damages, property matters, and contractual obligations.",
+        area4Title: "Criminal Cases",
+        area4Desc: "Legal follow-up, defense, and advice in criminal matters in accordance with applicable legal procedures.",
+        arbTitle: "Joint Chamber of Commerce Arbitration Guidance",
+        arbSubtitle: "How to incorporate an arbitration clause before signing contracts.",
+        arbBoxTitle: "Including an Arbitration Clause Before Contracting",
+        arbP1: "Parties wishing to rely on an arbitration clause should include the arbitration clause within the terms of their contracts before signing them.",
+        arbP2: "This means that if a dispute arises with the other party under that contract, the arbitration clause designates the arbitration mechanism; and if I (Jamil Mohammed Saleh) am named or selected as that arbitrator, I can assist in this capacity.",
+        libTitle: "Legal Resources Library (Four Languages)",
+        libSubtitle: "Curated legal notes and reference guides in Kurdish, Arabic, Persian, and English.",
+        filterCurrent: "Current Language",
+        filterAll: "All",
+        searchPlaceholder: "Search resources...",
+        bookTitle: "Appointment & WhatsApp Inquiry",
+        bookSubtitle: "Fill in your details to generate a structured message directly to Jamil Mohammed Saleh on WhatsApp.",
+        lblName: "Full Name",
+        lblPhone: "Phone / WhatsApp Number",
+        lblCaseType: "Matter / Request Type",
+        optArb: "Joint Chamber of Commerce Arbitration",
+        optFamily: "Family Matters",
+        optCivil: "Civil & Legal Cases",
+        optCriminal: "Criminal Cases",
+        lblAttendees: "Number of Attendees",
+        optAtt1: "1 person",
+        optAtt2: "2 people",
+        optAtt3: "3 people",
+        optAtt4: "4 people",
+        optAtt5: "5+ people",
+        lblTime: "Preferred Time",
+        lblSummary: "Case Summary",
+        submitBooking: "Send Appointment Request to WhatsApp",
+        sideBookTitle: "Booking Note",
+        sideBookDesc: `Submitting the form opens WhatsApp with a pre-filled message to ${PHONE_DISPLAY_HTML}. Please share sensitive documents only after initial coordination.`,
+        footerText: `Jamil Mohammed Saleh | WhatsApp: ${PHONE_DISPLAY_HTML}`,
+        readMore: "Read Resource"
+      }
+    };
+
+    const RESOURCES = [
+      {
+        lang: "ckb",
+        langLabel: "کوردی",
+        title: "نووسینی مەرجی ناوبژیوانی پێش واژۆکردنی گرێبەست",
+        summary: "رێنمایی سەرەتایی بۆ جێگیرکردنی بڕگەی ناوبژیوانی لە گرێبەستەکاندا پێش دروستبوونی ناکۆکی.",
+        body: "بۆ ئەوەی لە کاتی سەرهەڵدانی کێشە لە گرێبەستێکدا رێگەی ناوبژیوانی روون بێت، باشترە لە سەرەتا و پێش واژۆکردنی گرێبەستەکە، خاڵی تایبەت بە ناوبژیوانی و شێوازی دیاریکردنی ناوبژیوان لەناو دەقی گرێبەستەکەدا بنووسرێت."
+      },
+      {
+        lang: "ckb",
+        langLabel: "کوردی",
+        title: "ئامادەکردنی بەڵگەنامە پێش راوێژی یاسایی",
+        summary: "پێش دەستپێکردنی گفتوگۆ، گرێبەست، نامە و رێککەوتنەکان بە رێکخراوی ئامادە بکەن.",
+        body: "کۆکردنەوەی بەڵگە و گرێبەست و کورتەی مێژووی بابەت بە شێوەی رێکخراو یارمەتیدەرە بۆ ئەوەی وێنەی یاسایی بابەتەکە بە روونی ببینرێت."
+      },
+      {
+        lang: "ar",
+        langLabel: "عربی",
+        title: "صياغة شرط التحكيم المسبق في العقود",
+        summary: "إيضاح حول أهمية تضمين بند التحكيم في العقد قبل توقيعه لتحديد مسار الفصل في النزاع.",
+        body: "إدراج شرط التحكيم صراحةً قبل إبرام العقد يحدد مرجعية التحكيم في حال نشوء خلاف بين الطرفين، ويسهّل مباشرة إجراءات التحكيم المتفق عليها."
+      },
+      {
+        lang: "ar",
+        langLabel: "عربی",
+        title: "تنظيم الوقائع والمستندات في الدعاوى",
+        summary: "تسلسل الوقائع وتوثيق المستندات خطوة أساسية قبل عرض النزاع أو طلب الرأي القانوني.",
+        body: "ترتيب التسلسل الزمني للوقائع وحفظ المراسلات والعقود والوثائق المرتبطة بالموضوع يساعد على تقييم الموقف القانوني بدقة."
+      },
+      {
+        lang: "fa",
+        langLabel: "فارسی",
+        title: "نکات درج بند داوری پیش از امضای قرارداد",
+        summary: "چرا درج بند داوری پیش از انعقاد قرارداد اهمیت دارد و چگونه اختلاف را به مسیر داوری می‌برد.",
+        body: "پیش از امضای قرارداد، درج روشن بند داوری در متن قرارداد مشخص می‌کند که در صورت بروز اختلاف، رسیدگی از طریق داوری انجام شود و تکلیف تعیین داور چگونه باشد."
+      },
+      {
+        lang: "fa",
+        langLabel: "فارسی",
+        title: "تفکیک جنبه حقوقی و کیفری در طرح موضوع",
+        summary: "آشنایی اجمالی با تفاوت میان مطالبه حقوقی و تعقیب کیفری پیش از اقدام.",
+        body: "در بسیاری از پرونده‌ها، شناخت دقیق تفاوت میان دعاوی حقوقی و موضوعات کیفری و جمع‌آوری مدارک مرتبط، گام نخست برای انتخاب مسیر درست اقدام است."
+      },
+      {
+        lang: "en",
+        langLabel: "English",
+        title: "Pre-Contract Arbitration Clauses",
+        summary: "Why including an arbitration clause before signing a contract matters when a dispute arises.",
+        body: "Including an arbitration clause prior to executing a contract establishes the arbitration pathway if a disagreement occurs with the counterparty, and allows naming a chosen arbitrator where agreed."
+      },
+      {
+        lang: "en",
+        langLabel: "English",
+        title: "Preparing Facts & Documents Before Consultation",
+        summary: "A practical checklist of contracts, timelines, and key records to organize in advance.",
+        body: "Before an initial legal or arbitration discussion, preparing a concise timeline of events alongside key agreements and supporting records helps clarify the factual and legal picture."
+      }
+    ];
+
+    let currentLang = "ckb";
+    let currentFilter = "current";
+
+    function applyLanguage(lang) {
+      currentLang = lang;
+      const t = UI_TEXT[lang];
+      document.body.setAttribute("data-lang", lang);
+      document.documentElement.lang = lang === "ckb" ? "ku" : lang;
+      document.documentElement.dir = t.dir;
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.lang === lang);
+      });
+
+      document.getElementById("brandName").textContent = t.brand;
+      document.getElementById("navAreas").textContent = t.navAreas;
+      document.getElementById("navArbitration").textContent = t.navArbitration;
+      document.getElementById("navLibrary").textContent = t.navLibrary;
+      document.getElementById("navBooking").textContent = t.navBooking;
+      document.getElementById("heroEyebrow").textContent = t.heroEyebrow;
+      document.getElementById("heroTitle").textContent = t.heroTitle;
+      document.getElementById("heroLead").textContent = t.heroLead;
+      document.getElementById("heroCtaPrimary").textContent = t.heroCtaPrimary;
+      document.getElementById("heroCtaSecondary").textContent = t.heroCtaSecondary;
+      document.getElementById("panelTitle").textContent = t.panelTitle;
+      document.getElementById("panelDesc").textContent = t.panelDesc;
+      document.getElementById("directWaLink").textContent = t.panelBtn;
+      document.getElementById("areasTitle").textContent = t.areasTitle;
+      document.getElementById("areasSubtitle").textContent = t.areasSubtitle;
+      document.getElementById("area1Title").textContent = t.area1Title;
+      document.getElementById("area1Desc").textContent = t.area1Desc;
+      document.getElementById("area2Title").textContent = t.area2Title;
+      document.getElementById("area2Desc").textContent = t.area2Desc;
+      document.getElementById("area3Title").textContent = t.area3Title;
+      document.getElementById("area3Desc").textContent = t.area3Desc;
+      document.getElementById("area4Title").textContent = t.area4Title;
+      document.getElementById("area4Desc").textContent = t.area4Desc;
+      document.getElementById("arbTitle").textContent = t.arbTitle;
+      document.getElementById("arbSubtitle").textContent = t.arbSubtitle;
+      document.getElementById("arbBoxTitle").textContent = t.arbBoxTitle;
+      document.getElementById("arbP1").textContent = t.arbP1;
+      document.getElementById("arbP2").textContent = t.arbP2;
+      document.getElementById("libTitle").textContent = t.libTitle;
+      document.getElementById("libSubtitle").textContent = t.libSubtitle;
+      document.getElementById("filterCurrent").textContent = t.filterCurrent;
+      document.getElementById("filterAll").textContent = t.filterAll;
+      document.getElementById("libSearch").placeholder = t.searchPlaceholder;
+      document.getElementById("bookTitle").textContent = t.bookTitle;
+      document.getElementById("bookSubtitle").textContent = t.bookSubtitle;
+      document.getElementById("lblName").textContent = t.lblName;
+      document.getElementById("lblPhone").textContent = t.lblPhone;
+      document.getElementById("lblCaseType").textContent = t.lblCaseType;
+      document.getElementById("optArb").textContent = t.optArb;
+      document.getElementById("optFamily").textContent = t.optFamily;
+      document.getElementById("optCivil").textContent = t.optCivil;
+      document.getElementById("optCriminal").textContent = t.optCriminal;
+      document.getElementById("lblAttendees").textContent = t.lblAttendees;
+      document.getElementById("optAtt1").textContent = t.optAtt1;
+      document.getElementById("optAtt2").textContent = t.optAtt2;
+      document.getElementById("optAtt3").textContent = t.optAtt3;
+      document.getElementById("optAtt4").textContent = t.optAtt4;
+      document.getElementById("optAtt5").textContent = t.optAtt5;
+      document.getElementById("lblTime").textContent = t.lblTime;
+      document.getElementById("lblSummary").textContent = t.lblSummary;
+      document.getElementById("submitBooking").textContent = t.submitBooking;
+      document.getElementById("sideBookTitle").textContent = t.sideBookTitle;
+      document.getElementById("sideBookDesc").innerHTML = t.sideBookDesc;
+      document.getElementById("footerText").innerHTML = t.footerText;
+
+      renderLibrary();
+    }
+
+    function renderLibrary() {
+      const grid = document.getElementById("libraryGrid");
+      const query = document.getElementById("libSearch").value.trim().toLowerCase();
+      const effectiveLang = currentFilter === "current" ? currentLang : currentFilter;
+
+      const filtered = RESOURCES.filter((item) => {
+        const matchLang = effectiveLang === "all" || item.lang === effectiveLang;
+        const matchQuery =
+          !query ||
+          item.title.toLowerCase().includes(query) ||
+          item.summary.toLowerCase().includes(query) ||
+          item.body.toLowerCase().includes(query);
+        return matchLang && matchQuery;
+      });
+
+      grid.innerHTML = "";
+      filtered.forEach((item) => {
+        const card = document.createElement("article");
+        card.className = "resource-card";
+        card.setAttribute("dir", item.lang === "en" ? "ltr" : "rtl");
+        card.innerHTML = `
+          <div>
+            <div class="resource-meta">
+              <span>${item.langLabel}</span>
+            </div>
+            <h3>${item.title}</h3>
+            <p>${item.summary}</p>
+          </div>
+          <button type="button" class="read-link">${UI_TEXT[currentLang].readMore}</button>
+        `;
+        card.querySelector(".read-link").addEventListener("click", () => openModal(item));
+        grid.appendChild(card);
+      });
+    }
+
+    function openModal(item) {
+      const modalBox = document.querySelector("#resourceModal .modal-box");
+      modalBox.setAttribute("dir", item.lang === "en" ? "ltr" : "rtl");
+      document.getElementById("modalLang").textContent = item.langLabel;
+      document.getElementById("modalTitle").textContent = item.title;
+      document.getElementById("modalBody").textContent = item.body;
+      document.getElementById("resourceModal").classList.add("open");
+    }
+
+    document.getElementById("closeModal").addEventListener("click", () => {
+      document.getElementById("resourceModal").classList.remove("open");
+    });
+
+    document.getElementById("resourceModal").addEventListener("click", (e) => {
+      if (e.target.id === "resourceModal") {
+        e.currentTarget.classList.remove("open");
+      }
+    });
+
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
+    });
+
+    document.querySelectorAll(".filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        currentFilter = btn.dataset.filter;
+        document.querySelectorAll(".filter-btn").forEach((b) => {
+          b.classList.toggle("active", b.dataset.filter === currentFilter);
+        });
+        renderLibrary();
+      });
+    });
+
+    document.getElementById("libSearch").addEventListener("input", renderLibrary);
+
+    document.getElementById("bookingForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("clientName").value.trim();
+      const phone = document.getElementById("clientPhone").value.trim();
+      const caseSelect = document.getElementById("caseType");
+      const caseLabel = caseSelect.options[caseSelect.selectedIndex].text;
+      const attendeeSelect = document.getElementById("attendeeCount");
+      const attendeeLabel = attendeeSelect.options[attendeeSelect.selectedIndex].text;
+      const time = document.getElementById("preferredTime").value.trim();
+      const summary = document.getElementById("caseSummary").value.trim();
+
+      const lines = [
+        `${UI_TEXT[currentLang].submitBooking}`,
+        `${UI_TEXT[currentLang].lblName}: ${name}`,
+        `${UI_TEXT[currentLang].lblPhone}: ${phone}`,
+        `${UI_TEXT[currentLang].lblCaseType}: ${caseLabel}`,
+        `${UI_TEXT[currentLang].lblAttendees}: ${attendeeLabel}`
+      ];
+      if (time) {
+        lines.push(`${UI_TEXT[currentLang].lblTime}: ${time}`);
+      }
+      lines.push(`${UI_TEXT[currentLang].lblSummary}: ${summary}`);
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    });
+
+    applyLanguage("ckb");
+  </script>
+</body>
+</html>
